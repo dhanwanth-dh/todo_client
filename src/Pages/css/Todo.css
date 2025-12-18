@@ -4,5 +4,5 @@
     object-fit: contain;
     position: fixed;
     z-index: -10;
-    background-image: linear-gradient(rgb(81, 81, 234), violet, purple, deeppink);
+    background-image: linear-gradient(red, rgb(111, 13, 4), black);
 }

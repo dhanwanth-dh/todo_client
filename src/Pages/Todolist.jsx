@@ -136,7 +136,7 @@ const Todolist = () => {
                     <ul className='flex flex-row gap-10 width-500 flex-wrap pl-35 pt-15'>
                         {
                             todoArray.map((res) => (
-                                <li key={res._id} className='flex justify-between h-50 items-center bg-amber-900 w-70 rounded-3xl'>
+                                <li key={res._id} style={{ backgroundImage: "linear-gradient(black,red)" }} className='flex justify-between h-50 items-center w-70 rounded-3xl'>
                                     <h1 style={{ color: "pink" }} className='pl-5'>{res.todo}</h1>
                                     <div className="flex">
                                         <IconButton aria-label="delete" size="large" onClick={() => deleteTodo(res._id)}>
